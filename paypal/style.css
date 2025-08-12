@@ -1,0 +1,56 @@
+.main {
+    margin-left: 7rem;
+}
+
+.custom-bg-color {
+    background-color: #0D3685;
+    color: white;
+}
+
+.section-bg {
+    background-color: #0D3685;
+    padding: 3rem;
+    height: 55rem;
+    position: relative;
+    top: -9px;
+}
+
+.custom-bg-color1 {
+    background-color: #F9B822;
+    color: black;
+}
+
+.custom-color{
+    color: #1072EB;
+}
+
+.bg-color{
+    background-color: #0D3685;
+    padding-top: 5rem;
+    padding-bottom: 1rem;
+}
+
+.signup{
+    color: #0D3685;
+    border-radius: 30px;
+    padding: 1rem 7rem;
+}
+
+.btn{
+    background-color: #1072EB;
+}
+
+.first-list-color{
+    color: #001C64;
+    font-weight: bold;
+}
+
+.Second-list-color{
+    color: #001C64;
+    font-weight: bold;
+}
+
+.Third-list-color{
+    color: #001C64;
+    font-weight: bold;
+}
